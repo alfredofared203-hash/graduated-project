@@ -1,6 +1,4 @@
 import "@testing-library/jest-dom";
-import { vi } from "vitest";
-
 Object.defineProperty(window, "matchMedia", {
   writable: true,
   value: (query) => ({
@@ -18,9 +16,4 @@ Object.defineProperty(window, "matchMedia", {
     dispatchEvent: () => {
     }
   })
-});
-
-Object.defineProperty(HTMLElement.prototype, "scrollIntoView", {
-  writable: true,
-  value: vi.fn()
 });

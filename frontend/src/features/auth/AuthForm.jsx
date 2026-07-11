@@ -88,7 +88,7 @@ const AuthForm = () => {
   />{!isLogin && <><FormField
     control={form.control}
     name="role"
-    render={({ field }) => <FormItem><FormLabel>نوع الحساب</FormLabel><Select value={field.value} onValueChange={field.onChange}><FormControl><SelectTrigger className="rounded-xl"><SelectValue placeholder="اختر الدور" /></SelectTrigger></FormControl><SelectContent><SelectItem value="student">طالب</SelectItem><SelectItem value="teacher">معلم</SelectItem></SelectContent></Select><FormMessage /></FormItem>}
+    render={({ field }) => <FormItem><FormLabel>نوع الحساب</FormLabel><Select value={field.value} onValueChange={field.onChange}><FormControl><SelectTrigger className="rounded-xl"><SelectValue placeholder="اختر الدور" /></SelectTrigger></FormControl><SelectContent><SelectItem value="student">طالب</SelectItem></SelectContent></Select><FormMessage /></FormItem>}
   />{role === "student" && <FormField
     control={form.control}
     name="grade"
